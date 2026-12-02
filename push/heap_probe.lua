@@ -1,0 +1,6 @@
+-- heap probe: what does the gc walk actually visit? (static region)
+il.log("=== heap probe ===")
+il.log("il.base=0x" .. string.format("%x", il.base()))
+local n = il.heap(200)
+il.log("il.heap visited=" .. tostring(n))
+il.log("=== heap probe done ===")

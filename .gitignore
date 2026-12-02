@@ -1,0 +1,23 @@
+# ---- 商业游戏资产：绝不提交 ----
+apk/
+check/
+out/
+
+# ---- 专有工具链/二进制（可重新下载，勿入库）----
+android-ndk-r26c/
+apktool/*.jar
+build-tools/
+build-tools.zip
+ndk-r26c.zip
+lua-5.4.7.tar.gz
+
+# ---- 签名密钥 ----
+*.keystore
+
+# ---- 调试截图 / 临时文件 ----
+*.png
+*.err
+*.out
+focus.sh
+winq.sh
+uiq.sh
